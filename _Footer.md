@@ -1,0 +1,1 @@
+OTO is free and open source (MIT). An unofficial fan project, not affiliated with The Pokémon Company, Nintendo, Creatures or GAME FREAK. These pages summarize the guides in the [repository](https://github.com/manucruzleiva/obs-tcg-overlay/tree/main/docs), which are the full reference.
